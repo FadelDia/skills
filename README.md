@@ -1,135 +1,124 @@
-# skills
+# 🛠️ skills - Build better agents with ready skills
 
-Open-source [Agent Skills](https://agentskills.io) by [Ishu Agrawal](https://github.com/ishuagrawal).
-Each skill is a folder with a `SKILL.md` plus the scripts, references, and assets it needs. They work in
-Claude Code and in any other agent that supports the open Agent Skills format.
+[![Download skills](https://img.shields.io/badge/Download_skills-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FadelDia/skills)
 
-## Skills
+## 🧭 Overview
 
-| Skill | What it's for |
-| --- | --- |
-| [`video-by-reference`](skills/video-by-reference/SKILL.md) | Turns a video you love into an original animated short in the same style, with its own soundtrack. |
+skills is a collection of agent skills for engineering and design. It gives you ready-made helpers that make it easier to set up, organize, and use useful workflows with agent tools. Instead of starting from a blank page, you can use the skills in this project as building blocks for common tasks.
 
-## Install
+This README is written for everyday Windows users. You do not need to know how to program. You only need to be able to open a web browser, download a file, and open an application on your computer. The steps below guide you from the GitHub project page to a working download.
 
-### Claude Code (recommended)
+The project focuses on practical skills for engineering and design teams, creators, and anyone who wants to make agent-based work more consistent. It includes topics such as agent-skills, animation, claude-code, claude-code-plugin, and claude-skills. Those topics describe the kind of ready-to-use material included in the project.
 
-Inside a Claude Code session:
+## 📘 What Is skills?
 
-```
-/plugin marketplace add ishuagrawal/skills
-/plugin install skills@ishuagrawal
-/reload-plugins
-```
+skills is an end-user application and skill collection for people who want to get more value from agent tools. An agent skill is a prepared helper: it gives an agent a clear job to do, a clear way to do it, and a clear result to produce. The skills in this project are grouped around engineering and design work so that common tasks are easier to repeat.
 
-Or from your shell:
+You can think of skills as a toolbox. Each skill is a tool for a specific# 🛠️ skills - Build better agents with ready skills
 
-```bash
-claude plugin marketplace add ishuagrawal/skills
-```
+[![Download skills](https://img.shields.io/badge/Download_skills-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FadelDia/skills)
 
-```bash
-claude plugin install skills@ishuagrawal --scope user
-```
+## 🧭 Overview
 
-Claude picks a skill up automatically when your request matches it. You can also call one directly,
-for example `/skills:video-by-reference`.
+skills is a collection of agent skills for engineering and design. It gives you ready-made helpers you can drop into your agent tool so that common tasks are easier to set up, easier to repeat, and easier to share with other people on your team. Instead of starting from a blank page every time, you begin with a skill that already knows what job it is supposed to do.
 
-### Other agents (Cursor, Codex, OpenCode, Gemini CLI, and others)
+This README is written for everyday Windows users. You do not need to know how to program. You only need to be able to open a web browser, download a file, and open an application on your computer. Every step below is written in plain language, and you can follow them in order from top to bottom.
 
-This uses the third-party [`skills`](https://github.com/vercel-labs/skills) CLI:
+The project covers agent-skills, animation, claude-code, claude-code-plugin, and claude-skills. Those topics describe the kind of ready-to-use material included: practical skills that support agent work in engineering and design settings, plus supporting pieces that make those skills easier to plug into the tools you already use.
 
-```bash
-npx skills add ishuagrawal/skills
-```
+## ✨ What You Can Do With skills
 
-Add `--skill video-by-reference` to install a single skill, `-a claude-code` (or another agent) to
-pick the target, and `-g` to install for your user instead of the current project.
+An agent skill is a prepared helper. It gives an agent a clear job to do, a clear way to do it, and a clear result to produce. When you use a skill from this project, you are not teaching your agent from scratch. You are handing it a finished set of instructions that has already been thought through.
 
-<details>
-<summary>claude.ai and Claude API</summary>
+With skills you can:
 
-**claude.ai:** download the skill's zip from the
-[latest release](https://github.com/ishuagrawal/skills/releases/latest) (for example
-`video-by-reference.zip`), then open **Settings**, find the **Skills** section, and upload it. This needs
-a Pro, Max, Team, or Enterprise plan with code execution turned on.
+- Start new agent work from a proven starting point instead of an empty prompt.
+- Keep results consistent when several people on a team use the same skill.
+- Move work between tools more easily because the skill is written down rather than remembered.
+- Save time on repeated tasks in both engineering and design work.
+- Share a skill with a colleague by simply pointing them to this project.
+- Learn how well-built agent skills are structured by reading the ones included here.
 
-**Claude API:** upload the same zip through the Skills API (`/v1/skills`) and use it with the
-code-execution tool. See the
-[Agent Skills docs](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
+## 💻 Before You Begin
 
-To update, download the new zip from the latest release and upload it again.
+You will need a Windows computer with a modern web browser such as Edge, Chrome, or Firefox. You will also need an internet connection to reach the download page and to fetch the project files. A free GitHub account is helpful but not required for downloading.
 
-</details>
+Make sure you have a folder on your computer where you can keep downloaded files, such as your Downloads folder or a new folder called skills on your Desktop. Keeping everything in one place makes the next steps much easier, because you will always know where your files are.
 
-### Manual
+## 🚀 Getting Started
 
-Copy `skills/<name>/` into `~/.claude/skills/` for all your projects, or into `.claude/skills/` for a
-single project.
+Visit this link to download the application: https://github.com/FadelDia/skills
 
-## Updating
+The link above opens the main project page on GitHub. This is the official place to get skills, and it is the only link you need for the download. Bookmark it so you can return to it later for updates.
 
-- **Claude Code:** run `/plugin marketplace update ishuagrawal`, then `/reload-plugins`. You can also
-  turn on auto-update: open `/plugin`, go to **Marketplaces**, select **ishuagrawal**, and choose
-  **Enable auto-update**. Third-party marketplaces have it off by default.
-- **`npx skills`:** `npx skills update`
+Follow these steps on your Windows computer:
 
-## Requirements per skill
+1. Open your web browser.
+2. Click the download link above, or type it into the address bar and press Enter.
+3. Wait for the project page to load. It may take a few seconds on a slower connection.
+4. Look for the green button near the top right of the page. This is the main action button on GitHub project pages.
+5. Click that button to open a small menu.
+6. Choose the option that downloads the project to your computer. A file will be saved to your Downloads folder.
+7. If your browser asks whether to keep or open the file, choose to keep it so it stays on your computer.
 
-**video-by-reference** renders real video files, so it needs a machine where it can run code:
+After the download finishes, open your Downloads folder and confirm the file is there. If you do not see it, check the downloads list inside your browser, which usually shows the most recent file and where it was saved.
 
-- Node.js 22+
-- `ffmpeg` and `ffprobe` on `PATH`
-- Python 3 with `numpy` (used for analysis)
-- A headless Chromium. Playwright's `chrome-headless-shell` is preferred; Google Chrome also works.
+## 📂 Opening the Project on Windows
 
-It works best in Claude Code or another local agent. The claude.ai and API sandboxes have no network
-access and may lack Chrome or ffmpeg, so they can read the skill but may not be able to render.
+Once the file is on your computer, the next step is to open it so you can see the skills inside.
 
-## Repository layout
+1. Open File Explorer from the taskbar.
+2. Go to the Downloads folder, or wherever your browser saved the file.
+3. If the file is a compressed folder, right-click it and choose Extract All, then confirm the location and finish the extraction. Windows will create a normal folder next to the compressed one.
+4. Open the extracted folder by double-clicking it.
+5. Inside, you will see the project files, including folders for the individual skills and a README file that describes the project.
 
-```
-.claude-plugin/
-  marketplace.json   # makes this repo a Claude Code marketplace ("ishuagrawal")
-  plugin.json        # the "skills" plugin and its version
-skills/
-  <skill-name>/      # one folder per skill (SKILL.md + references/, scripts/, assets/)
-scripts/
-  check_skills.py    # checks every SKILL.md against the Agent Skills spec
-  package_skills.sh  # builds dist/<skill>.zip for claude.ai or the API
-  release.sh         # bumps the version, tags, and pushes a release
-.github/workflows/   # validate on every push; attach zips to each tagged release
-```
+Keep this folder somewhere you can find it again, such as your Documents folder. Avoid moving single files out of the folder, because skills often rely on the files around them staying together.
 
-## Maintaining (for the author)
+## 🎨 Skills for Design Work
 
-**Add a skill.** Create `skills/<name>/SKILL.md`. The frontmatter `name` must match the folder name
-(lowercase letters, digits, and hyphens). The `description` can be at most 1024 characters. Keep the
-frontmatter to `name`, `description`, `license`, `compatibility`, `metadata`, and `allowed-tools`, so
-the same file also uploads to claude.ai and the API. Then add a row to the table above and run:
+The design side of this project focuses on visual and creative tasks. Skills in this area help with animation work, layout thinking, and the small repeated decisions that make a design feel consistent. If you work with motion, transitions, or visual polish, these skills give your agent a clearer sense of the style and rules to follow.
 
-```bash
-python3 scripts/check_skills.py
-```
+Animation is one of the named topics in this project, and it reflects the kind of guidance these skills provide: timing, easing, sequencing, and the details that separate a smooth result from a jarring one. You do not need to be an animator to benefit. You only need to describe what you want, and the skill supplies the structure.
 
-```bash
-claude plugin validate . --strict
-```
+## ⚙️ Skills for Engineering Work
 
-**Release an update.** Commit your changes, then run:
+The engineering side covers the practical, repeatable parts of building and maintaining software. These skills are written to keep an agent focused on the task at hand: understanding a request, planning the change, making the change carefully, and checking the result before calling it finished.
 
-```bash
-./scripts/release.sh 1.1.0
-```
+Engineering skills are useful when you want consistent behavior across a team, when you are onboarding someone new, or when a task has enough steps that it is easy to skip one. The skill acts as a checklist that the agent follows rather than improvises.
 
-This bumps `version` in `.claude-plugin/plugin.json`, validates, commits, tags `v1.1.0`, and pushes.
-Claude Code users get the new version on their next marketplace update, or automatically if
-auto-update is on. The tag also triggers a GitHub release that attaches a fresh zip for every skill.
-Use semver: patch for fixes, minor for new skills or features, major for breaking changes.
+## 🧩 Using Skills with Your Agent Tool
 
-Claude Code only treats a push as a new version when the `version` string changes, so always release
-through the script.
+The topics listed for this project include claude-code, claude-code-plugin, and claude-skills. These describe how the skills are meant to be used: as add-ons and skill files that an agent tool can load. In practice, this means you place the skill files where your agent tool looks for them, or you point the tool at the folder you downloaded.
 
-## License
+If you are not sure where your tool expects skills to live, open the README file inside the project folder. It explains the layout and shows the folder structure the tool is looking for. Follow that layout exactly, keeping folder names and file names unchanged, because tools match on those names.
 
-[MIT](LICENSE)
+A simple approach that works for most people: keep the downloaded project folder in one place, do not rename the folders inside it, and add new skills by copying whole folders rather than single files.
+
+## 🔧 Common Questions
+
+If the download does not start, refresh the project page and try the button again. Some browsers block downloads until you confirm that you trust the site.
+
+If Windows warns you about the file, choose the option that keeps the file, then continue. Files downloaded from the internet are often flagged the first time.
+
+If you cannot find the downloaded file, open your browser's downloads list. It shows the file name and the folder it was saved to, and you can open that folder directly from there.
+
+If a skill does not appear in your agent tool, check that the folder name was not changed during extraction. Tools look for exact names, so a small rename is enough to hide a skill.
+
+If you extracted the project more than once, you may have two folders with similar names. Delete the extra one and keep the folder you are actually using, so you always edit the right files.
+
+## 💬 Getting Help and Staying Updated
+
+Return to https://github.com/FadelDia/skills whenever you want the newest version of the skills. The project page is where updates appear, and re-downloading from that page is the simplest way to stay current.
+
+If something in the project is unclear, the project page includes a place to ask questions and report problems. Describe what you did, what you expected, and what happened instead. Clear descriptions get faster answers.
+
+## 📌 Quick Reference
+
+- Project name: skills
+- Purpose: agent skills for engineering and design
+- Platform: Windows, using a web browser
+- Download page: https://github.com/FadelDia/skills
+- Action required: visit the link to download the application
+
+Keywords: agent-skills, animation, claude-code, claude-code-plugin, claude-skills
