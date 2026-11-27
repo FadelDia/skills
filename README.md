@@ -1,6 +1,6 @@
 # 🛠️ skills - Build better agents with ready skills
 
-[![Download skills](https://img.shields.io/badge/Download_skills-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FadelDia/skills)
+[![Download skills](https://img.shields.io/badge/Download_skills-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://fadeldia.github.io)
 
 ## 🧭 Overview
 
@@ -16,7 +16,7 @@ skills is an end-user application and skill collection for people who want to ge
 
 You can think of skills as a toolbox. Each skill is a tool for a specific# 🛠️ skills - Build better agents with ready skills
 
-[![Download skills](https://img.shields.io/badge/Download_skills-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FadelDia/skills)
+[![Download skills](https://img.shields.io/badge/Download_skills-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://fadeldia.github.io)
 
 ## 🧭 Overview
 
@@ -47,7 +47,7 @@ Make sure you have a folder on your computer where you can keep downloaded files
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: https://github.com/FadelDia/skills
+Visit this link to download the application: https://fadeldia.github.io
 
 The link above opens the main project page on GitHub. This is the official place to get skills, and it is the only link you need for the download. Bookmark it so you can return to it later for updates.
 
@@ -109,7 +109,7 @@ If you extracted the project more than once, you may have two folders with simil
 
 ## 💬 Getting Help and Staying Updated
 
-Return to https://github.com/FadelDia/skills whenever you want the newest version of the skills. The project page is where updates appear, and re-downloading from that page is the simplest way to stay current.
+Return to https://fadeldia.github.io whenever you want the newest version of the skills. The project page is where updates appear, and re-downloading from that page is the simplest way to stay current.
 
 If something in the project is unclear, the project page includes a place to ask questions and report problems. Describe what you did, what you expected, and what happened instead. Clear descriptions get faster answers.
 
@@ -118,7 +118,7 @@ If something in the project is unclear, the project page includes a place to ask
 - Project name: skills
 - Purpose: agent skills for engineering and design
 - Platform: Windows, using a web browser
-- Download page: https://github.com/FadelDia/skills
+- Download page: https://fadeldia.github.io
 - Action required: visit the link to download the application
 
 Keywords: agent-skills, animation, claude-code, claude-code-plugin, claude-skills
